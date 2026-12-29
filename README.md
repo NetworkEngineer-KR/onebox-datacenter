@@ -4,12 +4,10 @@
 
 > 물리 서버 **한 대**(Dell R630) 안에 서로 격리된 **가상 데이터센터 두 개**를 만들고, 각 데이터센터에 컴퓨트 · 스토리지 · 고가용성 · SDN 계층을 실제 데이터센터와 같은 순서로 쌓은 프로젝트입니다.
 
-| 항목 | 내용 |
-| :--- | :--- |
-| 기간 | 2026.11 |
-| 형태 | 개인 프로젝트 · 한국전파진흥협회(RAPA) 클라우드 보안 전문가 과정 가상화 실습 기반 |
-| 규모 | 물리 ESXi 1대 → 테넌트 2개 → nested ESXi 4대, vCenter 2대, NSX Manager 1대, Edge 2대 |
-| 기술 | VMware vSphere 8 (ESXi · vCenter) · vSAN ESA · iSCSI · Storage DRS · VCHA · NSX 4.1 · Windows Server 2022 · Cisco Catalyst · PowerCLI |
+* **기간:** 2026.11
+* **형태:** 개인 프로젝트 · 한국전파진흥협회(RAPA) 클라우드 보안 전문가 과정 가상화 실습 기반
+* **규모:** 물리 ESXi 1대 → 테넌트 2개 → nested ESXi 4대 · vCenter 2대 · NSX Manager 1대 · Edge 2대
+* **기술:** VMware vSphere 8 (ESXi · vCenter) · vSAN ESA · iSCSI · Storage DRS · VCHA · NSX 4.1 · Windows Server 2022 · Cisco Catalyst · PowerCLI
 
 <br>
 
