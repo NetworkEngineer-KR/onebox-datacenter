@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 876" width="1200" height="876"><title>원박스 데이터센터 논리 구성도</title><g font-family="Noto Sans CJK KR,Malgun Gothic,sans-serif">
+<rect width="1200" height="876" rx="20" fill="#08131b"/>
+<text x="36" y="48" font-size="24" fill="#ffffff" font-weight="700" text-anchor="start">원박스 데이터센터 · 논리 구성도</text>
+<text x="36" y="74" font-size="13.5" fill="#9fb3c2" font-weight="400" text-anchor="start">Dell R630 한 대 → 테넌트별 VSS·VLAN 분리 → 테넌트마다 nested ESXi · vCenter · 스토리지 · NSX</text>
+<rect x="30" y="96" width="780" height="370" rx="16" fill="#0b1f1c" stroke="#7cf29c" stroke-width="2"/>
+<text x="50" y="124" font-size="17" fill="#7cf29c" font-weight="700" text-anchor="start">Tenant A  ·  ms.team6.com</text>
+<text x="790" y="124" font-size="13" fill="#7cf29c" font-weight="600" text-anchor="end">VLAN 62 · 60.60.12.0/24</text>
+<text x="50" y="154" font-size="11.5" fill="#9fb3c2" font-weight="700" text-anchor="start">COMPUTE</text>
+<rect x="50" y="164" width="230" height="50" rx="8" fill="#0f2430" stroke="#7cf29c" stroke-width="1.2"/>
+<text x="165" y="185" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">vCenter 8.0.3</text>
+<text x="165" y="203" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">vcenter.ms.team6.com · .3 · VCHA</text>
+<rect x="50" y="226" width="230" height="128" rx="10" fill="#0e2a25" stroke="#7cf29c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="62" y="246" font-size="12" fill="#7cf29c" font-weight="600" text-anchor="start">Cluster CL-LMS · DRS 부분 자동화</text>
+<rect x="62" y="256" width="100" height="50" rx="8" fill="#0f2430" stroke="#7cf29c" stroke-width="1.2"/>
+<text x="112" y="277" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">esx01</text>
+<text x="112" y="295" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">.1 · nested</text>
+<rect x="168" y="256" width="100" height="50" rx="8" fill="#0f2430" stroke="#7cf29c" stroke-width="1.2"/>
+<text x="218" y="277" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">esx02</text>
+<text x="218" y="295" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">.2 · nested</text>
+<text x="62" y="328" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="start">yVM ×2 / host  ·  vMotion</text>
+<text x="62" y="345" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="start">템플릿 · 콘텐츠 라이브러리</text>
+<rect x="50" y="366" width="230" height="46" rx="8" fill="#0f2430" stroke="#7cf29c" stroke-width="1.2"/>
+<text x="165" y="385" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">VDS-LMS</text>
+<text x="165" y="403" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">업링크 2 · dPG-LMS_01/02</text>
+<text x="50" y="436" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="start">HA 해제 · DRS로 배치 관리</text>
+<text x="300" y="154" font-size="11.5" fill="#9fb3c2" font-weight="700" text-anchor="start">STORAGE</text>
+<rect x="300" y="164" width="230" height="108" rx="10" fill="#1f1a0c" stroke="#ffcf5c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="312" y="184" font-size="12" fill="#ffcf5c" font-weight="600" text-anchor="start">Datastore Cluster · SDRS 완전 자동</text>
+<rect x="312" y="194" width="100" height="46" rx="8" fill="#2a2210" stroke="#ffcf5c" stroke-width="1.2"/>
+<text x="362" y="213" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">iSCSI-LMS-01</text>
+<text x="362" y="231" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">19GB</text>
+<rect x="418" y="194" width="100" height="46" rx="8" fill="#2a2210" stroke="#ffcf5c" stroke-width="1.2"/>
+<text x="468" y="213" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">iSCSI-LMS-02</text>
+<text x="468" y="231" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">19GB</text>
+<text x="312" y="262" font-size="11.5" fill="#ffe39b" font-weight="400" text-anchor="start">유지보수 모드 → yVM 3대 자동 이동</text>
+<rect x="300" y="284" width="230" height="46" rx="8" fill="#0f2430" stroke="#7cf29c" stroke-width="1.2"/>
+<text x="415" y="303" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">vSAN ESA</text>
+<text x="415" y="321" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">nested 디스크로 스토리지 풀</text>
+<rect x="300" y="342" width="230" height="46" rx="8" fill="#0f2430" stroke="#7cf29c" stroke-width="1.2"/>
+<text x="415" y="361" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">로컬 VMFS 10GB ×3</text>
+<text x="415" y="379" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">호스트별</text>
+<rect x="300" y="400" width="230" height="46" rx="8" fill="#0f2430" stroke="#7cf29c" stroke-width="1.2"/>
+<text x="415" y="419" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">vApp → OVA</text>
+<text x="415" y="437" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">Workstation으로 이식</text>
+<text x="550" y="154" font-size="11.5" fill="#9fb3c2" font-weight="700" text-anchor="start">NSX 4.1</text>
+<rect x="560" y="164" width="230" height="50" rx="8" fill="#0f2430" stroke="#7cf29c" stroke-width="1.2"/>
+<text x="675" y="185" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">T0-LMS</text>
+<text x="675" y="203" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">A/S · 업링크 .17/.18 · 0.0.0.0/0</text>
+<rect x="560" y="250" width="230" height="46" rx="8" fill="#0f2430" stroke="#7cf29c" stroke-width="1.2"/>
+<text x="675" y="269" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">T1-LMS</text>
+<text x="675" y="287" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">테넌트 라우터</text>
+<rect x="560" y="332" width="110" height="50" rx="8" fill="#0f2430" stroke="#7cf29c" stroke-width="1.2"/>
+<text x="615" y="353" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Seg-00</text>
+<text x="615" y="371" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">10.10.10.0/24</text>
+<rect x="680" y="332" width="110" height="50" rx="8" fill="#0f2430" stroke="#7cf29c" stroke-width="1.2"/>
+<text x="735" y="353" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Seg-20</text>
+<text x="735" y="371" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">20.20.20.0/24</text>
+<rect x="560" y="400" width="230" height="46" rx="8" fill="#0f2430" stroke="#7cf29c" stroke-width="1.2"/>
+<text x="675" y="419" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Edge Cluster EC-LMS</text>
+<text x="675" y="437" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">edge-01 .21 · edge-02 .22</text>
+<path d="M675 214V250" fill="none" stroke="#7cf29c" stroke-width="1.6" opacity="1"/>
+<path d="M640 296V332M710 296V332" fill="none" stroke="#7cf29c" stroke-width="1.6" opacity="1"/>
+<rect x="830" y="96" width="340" height="370" rx="16" fill="#0b1828" stroke="#6cc8ff" stroke-width="2"/>
+<text x="850" y="124" font-size="17" fill="#6cc8ff" font-weight="700" text-anchor="start">Tenant B</text>
+<text x="1150" y="124" font-size="13" fill="#6cc8ff" font-weight="600" text-anchor="end">VLAN 61 · 60.60.11.0/24</text>
+<rect x="850" y="164" width="300" height="50" rx="8" fill="#0f2430" stroke="#6cc8ff" stroke-width="1.2"/>
+<text x="1000" y="185" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">vCenter 8.0.3</text>
+<text x="1000" y="203" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">60.60.11.3</text>
+<rect x="850" y="226" width="300" height="128" rx="10" fill="#0d2236" stroke="#6cc8ff" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="862" y="246" font-size="12" fill="#6cc8ff" font-weight="600" text-anchor="start">Cluster · nested ESXi 2대</text>
+<rect x="862" y="256" width="134" height="50" rx="8" fill="#0f2430" stroke="#6cc8ff" stroke-width="1.2"/>
+<text x="929" y="277" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">esx01</text>
+<text x="929" y="295" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">60.60.11.1</text>
+<rect x="1004" y="256" width="134" height="50" rx="8" fill="#0f2430" stroke="#6cc8ff" stroke-width="1.2"/>
+<text x="1071" y="277" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">esx02</text>
+<text x="1071" y="295" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">60.60.11.2</text>
+<text x="862" y="330" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="start">같은 서버, 다른 VLAN · 다른 vSwitch</text>
+<text x="862" y="347" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="start">→ Tenant A와 L2에서 완전히 분리</text>
+<rect x="850" y="366" width="300" height="46" rx="8" fill="#0f2430" stroke="#6cc8ff" stroke-width="1.2"/>
+<text x="1000" y="385" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">iSCSI 대상 2개</text>
+<text x="1000" y="403" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">Tenant B 전용</text>
+<rect x="30" y="500" width="1140" height="166" rx="16" fill="#0e1a24" stroke="#c6d3de" stroke-width="2"/>
+<text x="50" y="528" font-size="17" fill="#ffffff" font-weight="700" text-anchor="start">Physical ESXi  ·  Dell R630  ·  ESXi 8.0 U3  ·  192.168.2.77</text>
+<text x="1150" y="528" font-size="12" fill="#9fb3c2" font-weight="400" text-anchor="end">Nested ESXi: 2 vCPU · 32GB · 40GB + 10GB×3 · NIC 3 · VT-x 노출</text>
+<rect x="50" y="544" width="262" height="88" rx="10" fill="#102230" stroke="#c6d3de" stroke-width="1.4"/>
+<text x="181" y="572" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">vSwitch0</text>
+<text x="181" y="594" font-size="12" fill="#c6d3de" font-weight="600" text-anchor="middle">vmnic0 · VLAN 0</text>
+<text x="181" y="614" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">관리 · 공용 서비스</text>
+<rect x="332" y="544" width="262" height="88" rx="10" fill="#102230" stroke="#6cc8ff" stroke-width="1.4"/>
+<text x="463" y="572" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">VSS-11</text>
+<text x="463" y="594" font-size="12" fill="#6cc8ff" font-weight="600" text-anchor="middle">vmnic1 · VLAN 61</text>
+<text x="463" y="614" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">esxPG_B_01~03</text>
+<rect x="614" y="544" width="262" height="88" rx="10" fill="#102230" stroke="#7cf29c" stroke-width="1.4"/>
+<text x="745" y="572" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">VSS-12</text>
+<text x="745" y="594" font-size="12" fill="#7cf29c" font-weight="600" text-anchor="middle">vmnic2 · VLAN 62</text>
+<text x="745" y="614" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">esxPG_LMS_01~03</text>
+<rect x="896" y="544" width="262" height="88" rx="10" fill="#102230" stroke="#5b6b78" stroke-width="1.4"/>
+<text x="1027" y="572" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">vmnic3</text>
+<text x="1027" y="594" font-size="12" fill="#5b6b78" font-weight="600" text-anchor="middle">예비</text>
+<text x="1027" y="614" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">미할당</text>
+<text x="50" y="654" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="start">esxPG_* 보안 정책: 무차별 · MAC 변경 · 위조 전송 모두 수락</text>
+<path d="M745 466V544" fill="none" stroke="#7cf29c" stroke-width="2.2" opacity="1"/>
+<path d="M1000 466V500" fill="none" stroke="#6cc8ff" stroke-width="2.2" opacity="1"/>
+<path d="M463 500V544" fill="none" stroke="#6cc8ff" stroke-width="2.2" opacity="1"/>
+<path d="M1000 486H463V500" fill="none" stroke="#6cc8ff" stroke-width="2.2" opacity="0.9"/>
+<rect x="30" y="706" width="560" height="142" rx="16" fill="#1a160b" stroke="#ffcf5c" stroke-width="2"/>
+<text x="50" y="734" font-size="17" fill="#ffcf5c" font-weight="700" text-anchor="start">공용 인프라  ·  Windows Server 2022</text>
+<rect x="50" y="748" width="250" height="84" rx="8" fill="#2a2210" stroke="#ffcf5c" stroke-width="1.2"/>
+<text x="175" y="786" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">AD DS · DNS</text>
+<text x="175" y="804" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">DC.team6.com · 192.168.2.103</text>
+<rect x="320" y="748" width="250" height="84" rx="8" fill="#2a2210" stroke="#ffcf5c" stroke-width="1.2"/>
+<text x="445" y="786" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">iSCSI Target</text>
+<text x="445" y="804" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">VHDX 19GB ×4 · 테넌트별 대상 분리</text>
+<path d="M181 666V706" fill="none" stroke="#ffcf5c" stroke-width="2" opacity="1" stroke-dasharray="6 4"/>
+<rect x="620" y="706" width="550" height="142" rx="16" fill="#0e1a24" stroke="#c6d3de" stroke-width="2"/>
+<text x="640" y="734" font-size="17" fill="#ffffff" font-weight="700" text-anchor="start">물리 네트워크</text>
+<rect x="640" y="748" width="250" height="84" rx="8" fill="#132634" stroke="#9fb3c2" stroke-width="1.2"/>
+<text x="765" y="786" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">L3 Core · Catalyst 3750G</text>
+<text x="765" y="804" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">SVI .254 · Vlan1 192.168.2.253</text>
+<rect x="900" y="748" width="250" height="84" rx="8" fill="#132634" stroke="#9fb3c2" stroke-width="1.2"/>
+<text x="1025" y="786" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">L2 Access 스위치</text>
+<text x="1025" y="804" font-size="11.5" fill="#9fb3c2" font-weight="400" text-anchor="middle">R630 vmnic 포트 trunk (VLAN 61~64)</text>
+<path d="M890 790H900" fill="none" stroke="#9fb3c2" stroke-width="2" opacity="1"/>
+<path d="M1025 748V666" fill="none" stroke="#9fb3c2" stroke-width="2" opacity="1" stroke-dasharray="6 4"/>
+<text x="1040" y="700" font-size="11" fill="#9fb3c2" font-weight="400" text-anchor="start">trunk</text>
+</g></svg>
